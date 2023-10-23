@@ -1,5 +1,3 @@
-## n-to-m Line Decoder
-
 Here n represents the number of inputs and m represents the number of outputs.
 
 We start of by defining a simple 1-to-2 line decoder, the truth table is as follows:
