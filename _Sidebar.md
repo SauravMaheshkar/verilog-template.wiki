@@ -1,0 +1,5 @@
+* [n to m Decoder][decoder]
+* [Bit Comparator][bit-comparator]
+
+[decoder]: https://github.com/SauravMaheshkar/hdl/wiki/n%E2%80%90to%E2%80%90m-Line-Decoder
+[bit-comparator]: https://github.com/SauravMaheshkar/hdl/wiki/Bit-Comparator
