@@ -1,3 +1,5 @@
+# ToC
+
 * [n to m Decoder][decoder]
 * [Bit Comparator][bit-comparator]
 
